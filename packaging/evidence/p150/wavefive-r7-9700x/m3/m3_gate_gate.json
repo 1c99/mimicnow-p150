@@ -1,0 +1,543 @@
+{
+ "split": "gate",
+ "gate": "docs/GATES.md",
+ "inputs_match_record": true,
+ "references": {
+  "fp32/policy": {
+   "status": "ok",
+   "tensor_sha256": "e87a7d159f93896f22c2c7682b9ffea945813dd41154842cb56d80746e99c2e8"
+  },
+  "fp32/wm_standin": {
+   "status": "ok",
+   "tensor_sha256": "b40b164ce752c79c5928bba398e9e78ea310a9e4e13cd80ee29a746809a91ca6"
+  },
+  "bf16/policy": {
+   "status": "ok",
+   "tensor_sha256": "c9adb962a9ddeef5c08d2dd03e05f152090ad34ec29196357c9cb239d02fde8d"
+  },
+  "bf16/wm_standin": {
+   "status": "ok",
+   "tensor_sha256": "d9d8c324f9c2773416bf8d4c76814eafd3fb5eb4e085d067507b16b9df11326c"
+  }
+ },
+ "e_ref": {
+  "policy": {
+   "policy_action_nrmse": 0.007306730799790649,
+   "policy_action_nrmse_p95": 0.019488089541569793,
+   "policy_action_pcc_min": 0.9992644209786596,
+   "policy_target_p95_deg": 0.34245685982481244
+  },
+  "wm_standin": {
+   "wm1_standin_y_nrmse": 0.00767642449568148,
+   "wm1_standin_y_nrmse_p95": 0.009221834325424783,
+   "wm1_standin_y_pcc": 0.9999705841993403
+  }
+ },
+ "profiles": {
+  "accurate": {
+   "verdict": "PASS",
+   "row_counts": {
+    "NO-DATA": 10,
+    "PASS": 11
+   },
+   "device_meta": {
+    "commit": "92abaca",
+    "tt_metal": "18b718f8",
+    "profile": "accurate",
+    "split": "gate"
+   },
+   "sections": {
+    "4.1/b1": {
+     "device": {
+      "policy_action_nrmse": 0.0036331262646558497,
+      "policy_action_nrmse_p95": 0.008482629629678443,
+      "policy_action_pcc_min": 0.9999348404711139,
+      "policy_target_p95_deg": 0.1543622694904713
+     },
+     "verdict": "PASS",
+     "rows": [
+      {
+       "key": "accurate/4.1/b1/policy_action_nrmse",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.0036331262646558497,
+       "e_ref": 0.007306730799790649,
+       "bound": 0.012960096199685973,
+       "reason": "d_device 0.00363313 <= 1.5 * 0.00730673 + 0.002"
+      },
+      {
+       "key": "accurate/4.1/b1/policy_action_nrmse_p95",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.008482629629678443,
+       "e_ref": 0.019488089541569793,
+       "bound": 0.031232134312354692,
+       "reason": "d_device 0.00848263 <= 1.5 * 0.0194881 + 0.002"
+      },
+      {
+       "key": "accurate/4.1/b1/policy_action_pcc_min",
+       "verdict": "PASS",
+       "type": "similarity",
+       "d_device": 6.51595288860829e-05,
+       "e_ref": 0.0007355790213403601,
+       "bound": 0.0011133685320105402,
+       "reason": "d_device 6.51595e-05 <= 1.5 * 0.000735579 + 1e-05"
+      },
+      {
+       "key": "accurate/4.1/b1/policy_target_p95_deg",
+       "verdict": "PASS",
+       "type": "abs_deg",
+       "d_device": 0.1543622694904713,
+       "e_ref": 0.34245685982481244,
+       "bound": 0.6136852897372186,
+       "reason": "d_device 0.154362 <= 1.5 * 0.342457 + 0.1"
+      }
+     ]
+    },
+    "4.1/wide": {
+     "device": {
+      "policy_action_nrmse": 0.003628206605673536,
+      "policy_action_nrmse_p95": 0.008453632460582063,
+      "policy_action_pcc_min": 0.9999348404711139,
+      "policy_target_p95_deg": 0.15397883703099788
+     },
+     "verdict": "PASS",
+     "rows": [
+      {
+       "key": "accurate/4.1/wide/policy_action_nrmse",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.003628206605673536,
+       "e_ref": 0.007306730799790649,
+       "bound": 0.012960096199685973,
+       "reason": "d_device 0.00362821 <= 1.5 * 0.00730673 + 0.002"
+      },
+      {
+       "key": "accurate/4.1/wide/policy_action_nrmse_p95",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.008453632460582063,
+       "e_ref": 0.019488089541569793,
+       "bound": 0.031232134312354692,
+       "reason": "d_device 0.00845363 <= 1.5 * 0.0194881 + 0.002"
+      },
+      {
+       "key": "accurate/4.1/wide/policy_action_pcc_min",
+       "verdict": "PASS",
+       "type": "similarity",
+       "d_device": 6.51595288860829e-05,
+       "e_ref": 0.0007355790213403601,
+       "bound": 0.0011133685320105402,
+       "reason": "d_device 6.51595e-05 <= 1.5 * 0.000735579 + 1e-05"
+      },
+      {
+       "key": "accurate/4.1/wide/policy_target_p95_deg",
+       "verdict": "PASS",
+       "type": "abs_deg",
+       "d_device": 0.15397883703099788,
+       "e_ref": 0.34245685982481244,
+       "bound": 0.6136852897372186,
+       "reason": "d_device 0.153979 <= 1.5 * 0.342457 + 0.1"
+      }
+     ]
+    },
+    "4.2": {
+     "device": {
+      "wm1_standin_y_nrmse": 0.004081727365970806,
+      "wm1_standin_y_nrmse_p95": 0.005214018185747824,
+      "wm1_standin_y_pcc": 0.9999920475114635
+     },
+     "note": "stand-in weights (WM-STANDIN-v1), not a trained world model",
+     "verdict": "PASS",
+     "rows": [
+      {
+       "key": "accurate/4.2/wm1_standin_y_nrmse",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.004081727365970806,
+       "e_ref": 0.00767642449568148,
+       "bound": 0.01351463674352222,
+       "reason": "d_device 0.00408173 <= 1.5 * 0.00767642 + 0.002"
+      },
+      {
+       "key": "accurate/4.2/wm1_standin_y_nrmse_p95",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.005214018185747824,
+       "e_ref": 0.009221834325424783,
+       "bound": 0.015832751488137176,
+       "reason": "d_device 0.00521402 <= 1.5 * 0.00922183 + 0.002"
+      },
+      {
+       "key": "accurate/4.2/wm1_standin_y_pcc",
+       "verdict": "PASS",
+       "type": "similarity",
+       "d_device": 7.952488536466795e-06,
+       "e_ref": 2.9415800659737812e-05,
+       "bound": 5.412370098960672e-05,
+       "reason": "d_device 7.95249e-06 <= 1.5 * 2.94158e-05 + 1e-05"
+      }
+     ]
+    },
+    "4.3": {
+     "verdict": "NO-DATA",
+     "rows": [
+      {
+       "key": "accurate/4.3/wm1_y_nrmse",
+       "verdict": "NO-DATA",
+       "type": "relative_error",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "accurate/4.3/wm1_y_nrmse_p95",
+       "verdict": "NO-DATA",
+       "type": "relative_error",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "accurate/4.3/wm1_root_pos_p95_mm",
+       "verdict": "NO-DATA",
+       "type": "abs_mm",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "accurate/4.3/wm1_root_rot_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "accurate/4.3/wm1_joint_max_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      }
+     ]
+    },
+    "4.4": {
+     "verdict": "NO-DATA",
+     "rows": [
+      {
+       "key": "accurate/4.4/rollout32_root_pos_p95_mm",
+       "verdict": "NO-DATA",
+       "type": "abs_mm",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "accurate/4.4/rollout32_root_rot_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "accurate/4.4/rollout32_joint_max_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      }
+     ]
+    },
+    "4.5": {
+     "verdict": "NO-DATA",
+     "rows": [
+      {
+       "key": "accurate/4.5/screen_flag_agreement",
+       "verdict": "NO-DATA",
+       "type": "agreement",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "accurate/4.5/screen_peak_abs_err_p95",
+       "verdict": "NO-DATA",
+       "type": "abs_unitless",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      }
+     ]
+    }
+   }
+  },
+  "fast": {
+   "verdict": "FAIL",
+   "row_counts": {
+    "FAIL": 8,
+    "NO-DATA": 10,
+    "PASS": 3
+   },
+   "device_meta": {
+    "commit": "92abaca",
+    "tt_metal": "18b718f8",
+    "profile": "fast",
+    "split": "gate"
+   },
+   "sections": {
+    "4.1/b1": {
+     "device": {
+      "policy_action_nrmse": 0.022676730945058916,
+      "policy_action_nrmse_p95": 0.05782315923528396,
+      "policy_action_pcc_min": 0.9960253923100396,
+      "policy_target_p95_deg": 0.868872182105701
+     },
+     "verdict": "FAIL",
+     "rows": [
+      {
+       "key": "fast/4.1/b1/policy_action_nrmse",
+       "verdict": "FAIL",
+       "type": "relative_error",
+       "d_device": 0.022676730945058916,
+       "e_ref": 0.007306730799790649,
+       "bound": 0.012960096199685973,
+       "reason": "d_device 0.0226767 > 1.5 * 0.00730673 + 0.002"
+      },
+      {
+       "key": "fast/4.1/b1/policy_action_nrmse_p95",
+       "verdict": "FAIL",
+       "type": "relative_error",
+       "d_device": 0.05782315923528396,
+       "e_ref": 0.019488089541569793,
+       "bound": 0.031232134312354692,
+       "reason": "d_device 0.0578232 > 1.5 * 0.0194881 + 0.002"
+      },
+      {
+       "key": "fast/4.1/b1/policy_action_pcc_min",
+       "verdict": "FAIL",
+       "type": "similarity",
+       "d_device": 0.0039746076899603855,
+       "e_ref": 0.0007355790213403601,
+       "bound": 0.0011133685320105402,
+       "reason": "d_device 0.00397461 > 1.5 * 0.000735579 + 1e-05"
+      },
+      {
+       "key": "fast/4.1/b1/policy_target_p95_deg",
+       "verdict": "FAIL",
+       "type": "abs_deg",
+       "d_device": 0.868872182105701,
+       "e_ref": 0.34245685982481244,
+       "bound": 0.6136852897372186,
+       "reason": "d_device 0.868872 > 1.5 * 0.342457 + 0.1"
+      }
+     ]
+    },
+    "4.1/wide": {
+     "device": {
+      "policy_action_nrmse": 0.022679712116602812,
+      "policy_action_nrmse_p95": 0.05782315923528396,
+      "policy_action_pcc_min": 0.9960253923100396,
+      "policy_target_p95_deg": 0.868872182105701
+     },
+     "verdict": "FAIL",
+     "rows": [
+      {
+       "key": "fast/4.1/wide/policy_action_nrmse",
+       "verdict": "FAIL",
+       "type": "relative_error",
+       "d_device": 0.022679712116602812,
+       "e_ref": 0.007306730799790649,
+       "bound": 0.012960096199685973,
+       "reason": "d_device 0.0226797 > 1.5 * 0.00730673 + 0.002"
+      },
+      {
+       "key": "fast/4.1/wide/policy_action_nrmse_p95",
+       "verdict": "FAIL",
+       "type": "relative_error",
+       "d_device": 0.05782315923528396,
+       "e_ref": 0.019488089541569793,
+       "bound": 0.031232134312354692,
+       "reason": "d_device 0.0578232 > 1.5 * 0.0194881 + 0.002"
+      },
+      {
+       "key": "fast/4.1/wide/policy_action_pcc_min",
+       "verdict": "FAIL",
+       "type": "similarity",
+       "d_device": 0.0039746076899603855,
+       "e_ref": 0.0007355790213403601,
+       "bound": 0.0011133685320105402,
+       "reason": "d_device 0.00397461 > 1.5 * 0.000735579 + 1e-05"
+      },
+      {
+       "key": "fast/4.1/wide/policy_target_p95_deg",
+       "verdict": "FAIL",
+       "type": "abs_deg",
+       "d_device": 0.868872182105701,
+       "e_ref": 0.34245685982481244,
+       "bound": 0.6136852897372186,
+       "reason": "d_device 0.868872 > 1.5 * 0.342457 + 0.1"
+      }
+     ]
+    },
+    "4.2": {
+     "device": {
+      "wm1_standin_y_nrmse": 0.010459578558866346,
+      "wm1_standin_y_nrmse_p95": 0.012940913871357276,
+      "wm1_standin_y_pcc": 0.9999508750732793
+     },
+     "note": "stand-in weights (WM-STANDIN-v1), not a trained world model",
+     "verdict": "PASS",
+     "rows": [
+      {
+       "key": "fast/4.2/wm1_standin_y_nrmse",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.010459578558866346,
+       "e_ref": 0.00767642449568148,
+       "bound": 0.01351463674352222,
+       "reason": "d_device 0.0104596 <= 1.5 * 0.00767642 + 0.002"
+      },
+      {
+       "key": "fast/4.2/wm1_standin_y_nrmse_p95",
+       "verdict": "PASS",
+       "type": "relative_error",
+       "d_device": 0.012940913871357276,
+       "e_ref": 0.009221834325424783,
+       "bound": 0.015832751488137176,
+       "reason": "d_device 0.0129409 <= 1.5 * 0.00922183 + 0.002"
+      },
+      {
+       "key": "fast/4.2/wm1_standin_y_pcc",
+       "verdict": "PASS",
+       "type": "similarity",
+       "d_device": 4.912492672071167e-05,
+       "e_ref": 2.9415800659737812e-05,
+       "bound": 5.412370098960672e-05,
+       "reason": "d_device 4.91249e-05 <= 1.5 * 2.94158e-05 + 1e-05"
+      }
+     ]
+    },
+    "4.3": {
+     "verdict": "NO-DATA",
+     "rows": [
+      {
+       "key": "fast/4.3/wm1_y_nrmse",
+       "verdict": "NO-DATA",
+       "type": "relative_error",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "fast/4.3/wm1_y_nrmse_p95",
+       "verdict": "NO-DATA",
+       "type": "relative_error",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "fast/4.3/wm1_root_pos_p95_mm",
+       "verdict": "NO-DATA",
+       "type": "abs_mm",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "fast/4.3/wm1_root_rot_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "fast/4.3/wm1_joint_max_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      }
+     ]
+    },
+    "4.4": {
+     "verdict": "NO-DATA",
+     "rows": [
+      {
+       "key": "fast/4.4/rollout32_root_pos_p95_mm",
+       "verdict": "NO-DATA",
+       "type": "abs_mm",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "fast/4.4/rollout32_root_rot_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "fast/4.4/rollout32_joint_max_p95_deg",
+       "verdict": "NO-DATA",
+       "type": "abs_deg",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      }
+     ]
+    },
+    "4.5": {
+     "verdict": "NO-DATA",
+     "rows": [
+      {
+       "key": "fast/4.5/screen_flag_agreement",
+       "verdict": "NO-DATA",
+       "type": "agreement",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      },
+      {
+       "key": "fast/4.5/screen_peak_abs_err_p95",
+       "verdict": "NO-DATA",
+       "type": "abs_unitless",
+       "d_device": null,
+       "e_ref": null,
+       "bound": null,
+       "reason": "ref_fp32 not computable: no trained world-model weights"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "source": "device_run_gate.json",
+ "source_sha256": "aa4eb062ae11b6c8053d371139ee2819164bd3b55d2c264ee3f7d861a51f49ac",
+ "left_out": [
+  "policy_b1_s",
+  "policy_wide_s",
+  "upload_s",
+  "wm_s"
+ ],
+ "split": "gate",
+ "commit": "92abaca",
+ "tt_metal": "18b718f8",
+ "inputs": 3136,
+ "dispatch": "worker",
+ "read_sha256": {
+  "inputs_pt_sha256": "f64db7b31f0236092b0fed17629e0188a74457e170178b712f6d6edcf2396356",
+  "wm_standin_pt_sha256": "5969079310475fd41405983bedfdfa678cb512adf13f6bead0e4823f401c9c85"
+ },
+ "hash_ok": true,
+ "profiles": {
+  "accurate": {
+   "finite": true,
+   "b1_vs_wide_max_abs": 0.001953125,
+   "file": "eval/cache/gate/device_accurate.pt"
+  },
+  "fast": {
+   "finite": true,
+   "b1_vs_wide_max_abs": 0.01123046875,
+   "file": "eval/cache/gate/device_fast.pt"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+# Evidence
+
+All paths are under `packaging/evidence/p150/wavefive-r7-9700x/`.
+
+## Shipped
+
+| file | what |
+|---|---|
+| `m1/m1_layers_extract.json` | the per-layer check on the dev split, without one timing key |
+| `m1/probe_ops.txt` | op probes on random inputs |
+| `m3/device_run_gate_extract.json` | the gate's device run, without its timing keys (names the original and its sha256) |
+| `m3/m3_gate_gate.json` | the accuracy check's result, every row |
+
+## Left out
+
+Timing records, development reruns, run logs and run scripts of the development repository are not published.
+The three records under `refs/` (input hashes and the CPU reference manifest) are not published either: this
+project's publication scan keeps every `refs/` folder out. `code/scripts/refs.py` writes them again when you run it.
+Their sha256 are listed so that a later copy can be checked against this release.
+
+```
+892d2f75ec1af25a048d5af1723138796691323a180a3ef19d29a83888c18839  m1/dev_runs/device_run_dev_5b407c9.json
+5faf003aa0ffb9adfebc8554b594753db67aae9e94e09611f48edda9df57857f  m1/dev_runs/device_run_dev_92abaca.json
+08cb2f0382e0aa7892019fdc8aa153d6e373e33836d3b4a5de372e99b5fe40b7  m1/dev_runs/device_run_dev_b76e52f.json
+3e8631738331afc6d032aa71cc4fd87d07b69e22b2342786ccc84d5b4f5575a1  m1/dev_runs/device_run_dev_cdc2d12.json
+eeb2fc7be53ce12e70d791ef976971af947a6ec932dd20b8fe7f02e0d5be7c40  m1/dev_runs/guardcheck_run.log
+063970cbe190cb0af48633388c9d06f184621f8a7a7681287d70e1660ca697f9  m1/dev_runs/guardcheck_run.sh
+f97cd160ad69611788356856192df497c58f01cb4c8185c384769e73e8c41f90  m1/dev_runs/m3_rehearsal_dev_5b407c9.json
+f97cd160ad69611788356856192df497c58f01cb4c8185c384769e73e8c41f90  m1/dev_runs/m3_rehearsal_dev_b46f5a8.json
+1c3d624c13a1252fc711c2c6a093da90fc52a60cdecb227fa8ef5902b991530b  m1/dev_runs/m3_rehearsal_dev_b76e52f.json
+aabfacea2b63a44108d30f77037427283721d43dfd38630f9ffa75d926d6b2fb  m1/device_run_dev.json
+b248e27613a87d95f90aaa04f5bc870d8546fa43a42c37cd51683138886ede8e  m1/m1_layers.json
+47fdc29bb4be54aa21b0d7e44c4b0b55ff419066fe0642274c7a005ccf6fc867  m1/m1_run.log
+007499f586450b125b52953244805e29aee2a7951d45e581b7f94090e827b1a5  m1/m1_run.sh
+ef2bb821a9d8cfe43dcb45e5b3a64fb2fd27a0d704517189fe1dadaec176888e  m1/m1b_run.log
+2a529491cac2185f688c83ae10966742fa0aef38e789c5cc930b207bed1d8888  m1/m1b_run.sh
+fc167302cf53534b066dadfdf2a4b754cf6b83e5111fa15aea5c9062c29fd00f  m1/m3_rehearsal_dev.json
+02da6191814d34d029eed02014feb902b42f141c07910d4abc4f718f90e8bcc7  m1/provcheck_run.log
+09670ccd5d8b2300d0fa7e73626864a98e532ae8d7d1e43fc8370e5c72296298  m1/provcheck_run.sh
+1021b99054c55bc6e408069381d3fe89353d47c753d7bc448b5f71f59f3d772f  m1/recheck_run.log
+0ad1363990b748afa4479a813cb8d047afb1a3e7c439258d931451ff875fbdfc  m1/recheck_run.sh
+985c7af99e103f91c87bee9fa2578cd796b1c9dcf7c0f3131013457ad82a3653  m1/speed_probe_dev.json
+92c48353e63a1733012698a5c7cfc3f9385522923dc581bc0ac9562fd0f837d6  m1/speed_probe_dev_2.json
+93524ddd82b101659ce96f4c3e0f5995b3b5e1a3897af9abd356bf66c9e4272b  m1/speed_probe_run.log
+e648a6e9087f1478616af05d9ddf64879019bca50a0ea0f045f04fe2f64d5637  m1/speed_probe_run.sh
+de89253cbb98f3704da1890fee4eb7997e28295d52301cf98ebf73951e5f3b05  m2/bench.json
+42411e9223f5b8cb3e17c8e29be81477c8e3aff861f38c25217e91cfaf1cbdb6  m2/bench_cpu_best_effort.json
+2a70e8a456023d8a8efa64aba0ddc21e065d40dad44caba2140fe37342c2ee1f  m2/bench_cpu_default_isa_8t.json
+2bf8f438f1d51e6ef8e52cfea94650ce849eb64999944ce6910f9f6a880da200  m2/bench_net.json
+94a240514cf620212684e828e606389748c2cf2a74ad1f7a38075ecd17b4ab0a  m2/cpubest_run.log
+166c4d9e8040f317645476474645b04860938d8948695b9e03a3c38183829589  m2/cpubest_run.sh
+6cd3257dde342de832fac3c7f1e99ec1b3815ea5c180ac5469bfa6633e301d1c  m2/cpuisa8_run.log
+a3521e98a2a3974d266ed8226e53851ea93df0313162efb126dc791f8695ac7b  m2/cpuisa8_run.sh
+35a1ca6bcef1833fed8042290578a5fc6cde03bcf4c2c90a9fba287456e04d7d  m2/netbench_run.log
+da4b63b74e402c0896e3c88b954edceaf593a9a123cea11dc00ebc5c8d998507  m2/netbench_run.sh
+aa4eb062ae11b6c8053d371139ee2819164bd3b55d2c264ee3f7d861a51f49ac  m3/device_run_gate.json
+5e7c40c197a48be94e3766f28a85b9727777ad181323af5e51771545e0fd379c  m3/gate_run.log
+3ad1cca5238f0e870f289f24aca50b8f370954aec5c68efcdaceee06b053c0ca  m3/gate_run.sh
+4e54216c8f4b42327c150020022e36a3971c66b834c09df06286dc9fecd55c28  refs/inputs_dev.json
+4fab6c791cdd6846ee06ccf5c91c230e0e2e0588941f68da0c02075e93d790a6  refs/inputs_gate.json
+91795dd3bd593dc7dd58dd2914031c44500611d29d0cdd78d0b3094acfbb3620  refs/reference_manifest.v2.json
+e432b012bd482f6d158e818e863feae5a3935a3d8763fa817bb8402dbc106844  refs/refs_run.log
+fd730186506fadb475e541442bfca9d97cf763177e98273dab10b2903d6b5c91  refs/refs_run.sh
+```

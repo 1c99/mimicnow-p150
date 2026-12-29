@@ -1,0 +1,67 @@
+{
+ "repository": "https://github.com/wangyenjen/MimicNow",
+ "commit": "5b88138e0ceebb16f29b692da0d216090c216c86",
+ "commit_date": "2026-12-23T23:27:30-08:00",
+ "fetched": "2026-12-24",
+ "licence": {
+  "code": "Apache-2.0 (LICENSE)",
+  "g1_model": "BSD-3-Clause, Unitree Robotics (data/g1_description/LICENSE)",
+  "motion_data": "none in the repository; BONES-SEED is gated and not downloaded"
+ },
+ "checkpoints": {
+  "mimicnow_seed0.pt": {
+   "bytes": 36485893,
+   "sha256": "1afd6a425b64dde70aefd10e97fbd6a4d56d82ae0b8a2361b70eb964608b4069"
+  },
+  "mimicnow_seed1.pt": {
+   "bytes": 36485893,
+   "sha256": "38cb473bc88e837c025bdd5f100394b396bee2cde38cb950e8d34132a8b7a514"
+  },
+  "mimicnow_seed2.pt": {
+   "bytes": 36485893,
+   "sha256": "15f6536757c456fde01ac9a29f0b04b94cb42bffd209a19ec6c137c7da1aa36b"
+  },
+  "mimicnow_seed3.pt": {
+   "bytes": 36485893,
+   "sha256": "af3ae34dd56b94a3c1a438db3b0aee37092b70bb41b1edf69e945914cfda5255"
+  },
+  "mimicnow_seed4.pt": {
+   "bytes": 36485893,
+   "sha256": "2c9ba929f216923411beb8e9d8f65a6a5f470cddb2f402bdcb0ebecaecebb018"
+  },
+  "mimicnow_seed5.pt": {
+   "bytes": 36485893,
+   "sha256": "807396c36539e873a64b76720ed01d0fb116faf91aef4157ce96fda9f0688174"
+  },
+  "mimicnow_seed6.pt": {
+   "bytes": 36485893,
+   "sha256": "79d3bd54a90ac2fea0ac67ce6356c3c879ec0d1a35ab37efad10bb99f4ebcc7e"
+  },
+  "mimicnow_seed7.pt": {
+   "bytes": 36485893,
+   "sha256": "c703d85db402fafe1d35ff542bc9c57bfe1d118ea6f9f640e1eece2745cbb24d"
+  },
+  "mimicnow_seed8.pt": {
+   "bytes": 36485893,
+   "sha256": "abc7e994a96a0315557677a31d349ef0552ae03507d7874899382fa6f486053b"
+  },
+  "mimicnow_seed9.pt": {
+   "bytes": 36485893,
+   "sha256": "99e76fcc240d4c1a3cce3cb1018794357f603ca6676859ee395c81dddbb4b92d"
+  }
+ },
+ "files": {
+  "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "data/g1_description/LICENSE": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+  "data/g1_description/g1_29dof.xml": "a9922c0d522d0a3feb23699d32d3e92ce5e831c0bfb917f985cb8a9d21518737",
+  "mimicnow/networks.py": "58a5305dcf37230399eaefe2365c27fca7108be7933c0c71b96f6bf3672ceec8",
+  "mimicnow/wm_screen.py": "1bc860bd1821e547b28027aa91410da538e82ec81bcc533ca1cc30390d060a07",
+  "mimicnow/mdp.py": "8b1e603817b654eb78524e842f8464bf1ac46346c5c885f98d2c952f2131dc3a",
+  "mimicnow/motion.py": "be98743ad4cdebbd3aa0032053126df01dbbce749e79cf21fa3f786c36752562",
+  "mimicnow/rotations.py": "f0d75dd6d8398220aff7f2910e7ef4a559bf33368fa3324a6d405ee2304be8de",
+  "mimicnow/symmetry.py": "3d3f9a7229dfc3f1a5cbd3eb03982bf07afc83dcb82e2a3d51bf5d27a942e8a5",
+  "mimicnow/action_prior.py": "0e667c9900c9d22eee1580800a1cbb0eea78e3017a9d24510ab3da76c0eeee5e",
+  "mimicnow/robot.py": "ca9bc343b182e8c8d26b12342e4e97744e251646637164e372ee29ef6939bacc",
+  "mimicnow/kinematics.py": "2efc6cf546a9aa98a2d10656eef9789e7f3984a6e97b2904839cbc6baef6a2e2"
+ }
+}

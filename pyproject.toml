@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tt-mimicnow"
+version = "0.1.0"
+description = "MimicNow (Wang et al. 2026) Unitree G1 motion-tracking policy and world-model screening on a Tenstorrent Blackhole p150a"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "numpy"]
+
+[project.optional-dependencies]
+test = ["pytest", "mujoco"]
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["tt_mimicnow*"]
+
+[tool.setuptools.package-data]
+tt_mimicnow = ["_vendor/*.json", "_vendor/tt_med_common/kernels/*.cpp"]
+
+[tool.pytest.ini_options]
+testpaths = ["code/tt_mimicnow/tests"]
+markers = ["device: needs ttnn and a Tenstorrent device"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["packaging/evidence", "refs"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E731", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/*.py" = ["E402"]
+"**/__init__.py" = ["F401"]

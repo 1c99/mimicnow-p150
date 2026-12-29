@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# upstream clone (code + the 10 policy checkpoints); pinned in upstream.lock.json, fetched by dev/fetch_upstream.sh
+/refs/
+*.pt
+*.safetensors
+*.npz
+*.npy
+generated/
+eval/cache/
+eval/smoke/
