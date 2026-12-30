@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tt-mimicnow"
-version = "0.1.0"
+version = "0.1.1"
 description = "MimicNow (Wang et al. 2026) Unitree G1 motion-tracking policy and world-model screening on a Tenstorrent Blackhole p150a"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"

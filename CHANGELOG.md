@@ -6,6 +6,12 @@ All notable changes to mimicnow-p150 are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-31
+
+### Fixed
+
+- `test_input_record` now skips when the upstream tree is absent; it failed there in v0.1.0's CI.
+
 ## [0.1.0] - 2026-12-30
 
 ### Added

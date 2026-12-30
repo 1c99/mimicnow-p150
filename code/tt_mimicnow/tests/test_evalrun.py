@@ -1,7 +1,8 @@
 """The reference runs of GATES.md sections 4.1 and 4.2 on a few dev inputs (no gate-split output is made here)."""
+import pytest
 import torch
 
-from tt_mimicnow import evalrun
+from tt_mimicnow import evalrun, upstream
 from tt_mimicnow.weights import policy_from_checkpoint
 
 
@@ -20,6 +21,8 @@ def test_reference_runs_on_dev(up, ckpt0):
     assert y32.shape == y16.shape == (32, 70) and torch.isfinite(y16).all() and not torch.equal(y16, y32)
 
 
+@pytest.mark.skipif(not upstream.mjcf_path().is_file(),
+                    reason="refs/upstream not present (the MJCF comes from it); run dev/fetch_upstream.sh")
 def test_input_record(tmp_path):
     sp = evalrun.load_split("dev", limit=8)
     torch.save({"x": 1}, tmp_path / "inputs.pt")
